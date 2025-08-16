@@ -50,10 +50,7 @@ ice-skating-analysis/
 │   └── sample_skating_video.mp4
 │
 ├── output/
-│   ├── sample_skating_video_single_leg.mp4
-│   ├── sample_skating_video_dual_leg.mp4
-│   ├── sample_skating_video_full_body.mp4
-│   ├── sample_skating_video_pro.mp4
+│   ├── OUTPUT_README.md
 │   └── angle_history_pro.png
 │
 ├── assets/
